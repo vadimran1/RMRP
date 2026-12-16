@@ -1,8 +1,8 @@
 {
-  "version": 64,
-  "tag": "d64",
-  "date": "2026-10-23",
-  "notes": "обновление данных",
+  "version": 65,
+  "tag": "d65",
+  "date": "2026-12-16",
+  "notes": "нейросеть: отвечает DeepSeek",
   "files": [
     {
       "name": "zakonka.json",
@@ -26,8 +26,8 @@
     },
     {
       "name": "aiconfig.json",
-      "sha256": "33c2f3b35ad122c76040d6c47e8f378c7ac8a4f021300e716f3017da4302277c",
-      "size": 634
+      "sha256": "ad8c46a88a025da567ae7c99a92ead0c46b12ea97d36f66b740fcfc79e2c177b",
+      "size": 562
     },
     {
       "name": "legal_items.png",
