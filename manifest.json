@@ -1,8 +1,8 @@
 {
-  "version": 65,
-  "tag": "d65",
+  "version": 66,
+  "tag": "d66",
   "date": "2026-12-16",
-  "notes": "нейросеть: отвечает DeepSeek",
+  "notes": "нейросеть и оплата починены",
   "files": [
     {
       "name": "zakonka.json",
@@ -21,8 +21,8 @@
     },
     {
       "name": "changelog.json",
-      "sha256": "a4e7c9e88961fd62a16bbbc89b0e2cf3299e17561559bc840afa901bb75fc54a",
-      "size": 26769
+      "sha256": "798372addb52341bb3fdc386fc4532b3394efdf3a2bb4fbfe708e5f9ca7401eb",
+      "size": 27335
     },
     {
       "name": "aiconfig.json",
