@@ -1,13 +1,13 @@
 {
-  "version": 68,
-  "tag": "d68",
+  "version": 70,
+  "tag": "d70",
   "date": "2026-12-22",
   "notes": "6.18: Onyx",
   "files": [
     {
       "name": "zakonka.json",
-      "sha256": "4757bb3d0a3a74be5eb586e922e89c445e6126bf0cb17365c0bc34de48faeb2e",
-      "size": 5976927
+      "sha256": "32c9dcf45ca144909c25681262700c4428e70a8e2ba330b6a377cd049ae53b80",
+      "size": 6232662
     },
     {
       "name": "guides.json",
@@ -21,8 +21,8 @@
     },
     {
       "name": "changelog.json",
-      "sha256": "c9b62355f8788de451793b7b411999cc299bb2016a00fb83ca28cbd297302ef8",
-      "size": 27856
+      "sha256": "858df4c93b023acb66fc2f2ae45f7245c7ee20b2808a58cdcc618aed9c439b53",
+      "size": 28728
     },
     {
       "name": "aiconfig.json",
