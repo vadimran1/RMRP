@@ -1,13 +1,13 @@
 {
-  "version": 67,
-  "tag": "d67",
-  "date": "2026-12-16",
-  "notes": "6.17: нейросеть, оплата, окно",
+  "version": 69,
+  "tag": "d69",
+  "date": "2026-12-22",
+  "notes": "Законы и правила с форума",
   "files": [
     {
       "name": "zakonka.json",
-      "sha256": "4757bb3d0a3a74be5eb586e922e89c445e6126bf0cb17365c0bc34de48faeb2e",
-      "size": 5976927
+      "sha256": "32c9dcf45ca144909c25681262700c4428e70a8e2ba330b6a377cd049ae53b80",
+      "size": 6232662
     },
     {
       "name": "guides.json",
@@ -21,8 +21,8 @@
     },
     {
       "name": "changelog.json",
-      "sha256": "4dad8f3d2710419cf665b80b8851d03fb73ca0a32b6f33809448a211708862bb",
-      "size": 27599
+      "sha256": "6bd8f2551db895f22a7a47247f9850c842121e64d17431a1bec093b20da710b0",
+      "size": 28364
     },
     {
       "name": "aiconfig.json",
