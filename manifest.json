@@ -205,13 +205,13 @@
   "app": {
     "version": "6.18",
     "name": "Pamyatka-RMRP.exe",
-    "sha256": "f390debe34937abb2555200e3d27c9b1f80ae1cc57debb796bd843f1d2b633e6",
-    "size": 43688223,
+    "sha256": "78fb40ae906a3d52565f4aabe4df9e8668775b0b4a76108da3e536a64ca826cd",
+    "size": 43645194,
     "notes": "6.18: новое название Onyx и логотип",
     "parts": [
       {
         "name": "Pamyatka-RMRP.exe.p1",
-        "sha256": "ee23c9bf94a31fdfa9c9188621a4e913c58eec681c1af51a497a92b23c086174",
+        "sha256": "3150a6c2d8b0b564410fc70a37a6d1c02cb4c5ea1aedc67a4dffebc2d903b029",
         "size": 2097152
       },
       {
@@ -236,83 +236,83 @@
       },
       {
         "name": "Pamyatka-RMRP.exe.p6",
-        "sha256": "116920456f1b13e8afb01573be03231c9947c31986a529684e39c69ec2f6f5a2",
+        "sha256": "fef12c32a6a61ace09d145f12add5b5a2924f92f05622631242fd023bbccf2be",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p7",
-        "sha256": "1d6ac10191292c39c6c73684e5ffbef2f3960c9e7898f1dbd584df58c1b6649e",
+        "sha256": "70576d51f02adba7e32ead25feebedec87fd17460034c3594155870e9416ef54",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p8",
-        "sha256": "ecc79581c333b4fe79d94f23746aaa02380c0de81d2b484ecd3b3237ae0f4d79",
+        "sha256": "b87552511989b02b0bfbcaf50afcdccca8e928e3bc36dfcde2c9bcaadc4ea682",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p9",
-        "sha256": "dcdcf5bac56f6bb221f68179c90e6e460bb257e49e802884553d50fa9cbf8e8a",
+        "sha256": "fc9a420e09272aca8de3029a595ecad5e6e476d519ace95513a3dc1e94739720",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p10",
-        "sha256": "af7337dbdc6c9a8badd75d53d750b2ebc9a24f4af42a23c57f34d04f23ffb41e",
+        "sha256": "53664c6b2d527778300b1f56bfe50c8c39862e86d1522acbf33f68d633f96777",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p11",
-        "sha256": "b3ff5bd43dce19c1e65c2168a8ff35e1984d8171a355d06d421dcadfe6ff28e5",
+        "sha256": "2f7d9bc1d42d0485cce3efb99cf6facdf4884d5ffcb9f5f3cc9ac929b87ccd15",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p12",
-        "sha256": "664694e18a7af5f38afc75ba5b92136fb6980815d1372eefd26ce1d576942e8c",
+        "sha256": "3650b8ef1c13295fd022a85425bd13206917688b1ceb39e2716e3239be9d6419",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p13",
-        "sha256": "77fcec626bbc0ca7b93d86c704ae4288afac73dcf4d505daa7200bda25d8d0a7",
+        "sha256": "d8c631ebb7cb23375e0f31415a9111f52e75ac333103bed49d5f7b29518ce4f6",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p14",
-        "sha256": "8a6d89d7226d6d0acee5af9f7909c145bc08bfef1a8609554a65beda39ff4df7",
+        "sha256": "4c6dde07d44e4d551475e82fa43223ce402cf3f6008d4b43a201458ad683787a",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p15",
-        "sha256": "419f4bb75801093f840b11cbd803c03373d81a0feae941297718f0e30215f4c8",
+        "sha256": "ed9c11e8b77b6b61fa69d9f385d6f9af37a3df32cb77635b98f885fbac8a11a2",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p16",
-        "sha256": "699188d0d4652f87e429582678832e93817da7ea03efc8c561f05b83250b417a",
+        "sha256": "ae25b3b434c35f83d43567e06e846244a34869bd6621fe57405dc7bb0d76c2c1",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p17",
-        "sha256": "5783b5e3bbac522521e973298e6084c973a7af125b597ccff2113dbc485017f3",
+        "sha256": "a55cbac2af43c5ca596cfd2929ea2a9edd38ef3ea6aec7e65d269168e07038bd",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p18",
-        "sha256": "7bf83112e6d0c6189f59888db571395596481ab9a9be7f10b8a5c2c12fc17a32",
+        "sha256": "6a95f32de47e7a012fbe9d5332cb18070a053e63a8fc91cb31e003b787a08590",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p19",
-        "sha256": "f9e957ac192b1bd6cb21ef88407e8db747e2f2fc017ef9b04db20539eb39fdfd",
+        "sha256": "eeb5e9356a2b40853ed52ba93ec76d618adb40347bd9b1a3b317425ab9c790ee",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p20",
-        "sha256": "9e5352a1f86c689a177643355c052cc822ffaa7a40928da3a86843242a133f63",
+        "sha256": "ab332dae293305a5fc811443e7174a08a22e7208327a77b2f4ee7d106e86527a",
         "size": 2097152
       },
       {
         "name": "Pamyatka-RMRP.exe.p21",
-        "sha256": "4c8e98a82c2482a63ed587ba42908dab61979242a4e8675657f77a156e5b148f",
-        "size": 1745183
+        "sha256": "bb54cd8b7b1e286a09a7f076d176e78a4ffbb35c7a187e086dcaa34e459624b0",
+        "size": 1702154
       }
     ]
   }
