@@ -7,7 +7,7 @@
  "networks": [
   {
    "id": "deepseek",
-   "label": "DeepSeek",
+   "label": "Нейросеть Onyx",
    "provider": "deepseek"
   }
  ],
